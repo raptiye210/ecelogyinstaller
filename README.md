@@ -1,2 +1,0 @@
-# ecelogyinstaller
-Ecelogy yazılım yükleyici
